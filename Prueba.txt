@@ -1,1 +1,4 @@
 print("Hello World");
+movement: w a s d
+jump : space
+crouch: s, DownArrowKey
